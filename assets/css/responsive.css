@@ -70,7 +70,6 @@
 
   .section-title,
   .vision-content h2,
-  .enquiry-copy h2,
   .mwp-commitment h2 {
     font-size: 38px;
     line-height: 1.15;
@@ -80,7 +79,6 @@
   .section-header p,
   .about-copy .body-text,
   .vision-content blockquote,
-  .enquiry-copy>p,
   .faq-answer p,
   .drives-text,
   .mwp-commitment p {
@@ -164,12 +162,10 @@
 
   .section-desc,
   .section-header p,
-  .why-card p,
   .machine-card p,
   .specialised-card p,
   .blog-body p,
-  .faq-answer p,
-  .enquiry-copy>p {
+  .faq-answer p {
     font-size: 16px;
     line-height: 1.65;
     color: var(--text-main);
@@ -271,7 +267,6 @@
     display: none;
   }
 
-  .why-grid,
   .footer-grid,
   .blog-grid,
   .drives-grid,
@@ -407,17 +402,17 @@
 
   .credentials-item {
     gap: 0.55rem;
-    padding: 0.75rem 0;
+    padding: 0.42rem 0;
   }
 
   .credentials-icon {
-    width: 32px;
-    height: 32px;
+    width: 42px;
+    height: 42px;
   }
 
   .credentials-icon::before {
-    width: 16px;
-    height: 16px;
+    width: 22px;
+    height: 22px;
   }
 
   .credentials-text {
@@ -435,17 +430,15 @@
   .section-desc,
   .section-header p,
   .about-copy .body-text,
-  .why-card p,
   .machine-card p,
   .specialised-card p,
   .blog-body p,
-  .faq-answer p,
-  .enquiry-copy>p {
+  .faq-answer p {
     font-size: 18px;
     font-weight: 500;
     line-height: 1.65;
-    color: #061529;
-    text-align: justify;
+    color: #000000;
+    text-align: center;
   }
 
   .enquiry-form>p,
@@ -460,7 +453,7 @@
     font-size: 18px;
     font-weight: 500;
     line-height: 1.65;
-    text-align: justify;
+    text-align: center;
   }
 
   .hero-kpis {
@@ -505,7 +498,6 @@
     height: 360px;
   }
 
-  .why-grid,
   .footer-grid,
   .blog-grid,
   .drives-checklist,
@@ -583,7 +575,7 @@
   .brand-logo {
     flex: 1 1 auto;
     min-width: 0;
-    max-width: calc(100% - 52px);
+    max-width: calc(100% - 58px);
     justify-content: flex-start;
   }
 
@@ -595,11 +587,37 @@
   .site-header .logo-plate img,
   .site-header.is-scrolled .logo-plate img {
     height: auto;
-    max-height: 44px;
-    width: auto;
+    max-height: 76px;
+    width: clamp(235px, 68vw, 315px) !important;
     max-width: 100%;
     object-fit: contain;
     object-position: left center;
+  }
+
+  .mobile-toggle {
+    width: 48px;
+    height: 48px;
+    gap: 6px;
+    padding: 10px;
+  }
+
+  .mobile-toggle span {
+    width: 26px;
+    height: 2.5px;
+  }
+
+  .machinery-carousel .carousel-arrow {
+    top: 204px;
+    width: 40px;
+    height: 40px;
+  }
+
+  .machinery-carousel .carousel-arrow--prev {
+    left: 0.5rem;
+  }
+
+  .machinery-carousel .carousel-arrow--next {
+    right: 0.5rem;
   }
 
   .social-dock {
@@ -652,6 +670,11 @@
   .capacity-finder-desc {
     margin: 0 auto;
   }
+
+  .capacity-tabs-heading {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 640px) {
@@ -698,11 +721,26 @@
     gap: 14px;
   }
 
+  .hww-card-icon {
+    font-size: 20px;
+  }
+
+  .hww-card-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .hww-card h3 {
+    font-size: 20px;
+    line-height: 1.3;
+  }
+
   .hww-card p {
-    color: #090D16;
+    color: #000000;
     font-size: 0.92rem;
     font-weight: 500;
     line-height: 1.6;
+    text-align: center;
   }
 }
 
@@ -968,36 +1006,61 @@
 
   p,
   .section-desc,
+  .enquiry-copy>p,
   .capacity-finder-desc,
   .cert-support-desc,
-  .hww-card p,
-  .why-card p,
   .faq-section .faq-answer-inner p,
   .faq-subnote,
   .review-feature-text,
   .review-feature-author p {
     font-size: 18px !important;
-    color: #0B1F3B;
+    color: #000000;
     line-height: 1.6;
+  }
+
+  .why-icon {
+    font-size: 18px;
+  }
+
+  .why-icon svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .why-card h3 {
+    font-size: 18px;
+    line-height: 1.3;
+  }
+
+  .why-card p {
+    font-size: 16px !important;
+    color: #000000;
+    line-height: 1.5;
+    text-align: center;
+  }
+
+  .hww-card p {
+    font-size: 15px !important;
+    color: #000000;
+    line-height: 1.55;
   }
 
   .cert-card p {
     font-size: 17px !important;
-    color: #0B1F3B;
+    color: #000000;
     line-height: 1.55;
   }
 
   .blog-card p,
   .blog-card .blog-body p {
     font-size: 16px !important;
-    color: #0B1F3B;
+    color: #000000;
     line-height: 1.6;
   }
 
   .hero p,
   .credentials-section p,
   .hww-header p,
-  .capacity-finder-card p,
   .client-reviews-section .reviews-summary-col p,
   .testimonials-section .testimonials-desc,
   .testimonials-section .video-card p,
@@ -1008,14 +1071,32 @@
     line-height: 1.6;
   }
 
+  .capacity-finder-card p {
+    font-size: 16px !important;
+    color: #FFFFFF;
+    line-height: 1.42;
+  }
+
   .site-footer .footer-bottom,
   .site-footer .footer-bottom p,
   .site-footer .footer-bottom a {
-    font-size: 18px !important;
+    font-size: 15px !important;
   }
 }
 
 @media (max-width: 767px) {
+
+  .credentials-item {
+    padding: 0.42rem 0;
+  }
+
+  .enquiry-copy>p {
+    font-size: 18px;
+    color: #000000;
+    font-weight: 400;
+    line-height: 1.6;
+    text-align: center;
+  }
 
   p,
   .section-desc,
@@ -1023,14 +1104,18 @@
   .cert-support-desc,
   .hww-card p,
   .cert-card p,
-  .why-card p,
   .faq-subnote,
   .review-feature-text,
-  .review-feature-author p {
+  .review-feature-author p,
+  .machine-card p,
+  .specialised-card p,
+  .blog-body p,
+  .faq-answer p {
     font-size: 20px;
     color: #000000;
     font-weight: 500;
     line-height: 1.55;
+    text-align: center;
   }
 
   .blog-card .blog-body h3 {
@@ -1087,7 +1172,8 @@
 
   .site-header .logo-plate img,
   .site-header.is-scrolled .logo-plate img {
-    width: clamp(225px, 70vw, 300px);
+    width: clamp(235px, 68vw, 315px) !important;
+    max-height: 76px;
     height: auto;
   }
 
@@ -1095,19 +1181,94 @@
     flex: 0 0 100%;
   }
 
+  .machinery-section .machine-body {
+    align-items: center;
+    text-align: center;
+  }
+
+  .machinery-section .machine-body h3,
+  .machinery-section .machine-body p {
+    text-align: center;
+    color: #000000;
+  }
+
+  .machinery-section .machine-cta-wrap {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+
   .machinery-section .machine-specs li {
     font-size: 16px;
     line-height: 1.5;
   }
 
+  .vision-content,
+  .vision-content h2,
+  .vision-content blockquote,
+  .vision-content .founder-meta,
+  .vision-content .founder-meta strong,
+  .vision-content .founder-meta span {
+    text-align: center;
+    align-items: center;
+  }
+
+  .why-section {
+    padding: 36px 0 42px;
+  }
+
+  .why-section .section-header {
+    margin-bottom: 28px;
+  }
+
+  .why-icon {
+    width: 72px;
+    height: 72px;
+    font-size: 34px;
+  }
+
+  .why-icon svg {
+    width: 34px;
+    height: 34px;
+  }
+
+  .hww-card-icon {
+    width: 72px;
+    height: 72px;
+    font-size: 34px;
+  }
+
+  .hww-card-icon svg {
+    width: 34px;
+    height: 34px;
+  }
+
+  .contact-method .method-icon,
+  .contact-info-icon,
+  .about-feature-icon,
+  .about-metric-icon {
+    width: 52px;
+    height: 52px;
+  }
+
+  .contact-method .method-icon svg,
+  .contact-info-icon svg,
+  .about-feature-icon svg,
+  .about-metric-icon svg {
+    width: 24px;
+    height: 24px;
+  }
+
   .why-card h3 {
-    font-size: 20px;
+    font-size: 18px;
     line-height: 1.3;
   }
 
   .why-card p {
     font-size: 18px;
-    line-height: 1.6;
+    line-height: 1.55;
+    color: #000000;
+    text-align: center;
   }
 
   /* Mobile Footer: centered text, 18px titles, 17px list items */
@@ -1128,6 +1289,13 @@
 
   .site-footer .footer-brand .logo-plate {
     margin-inline: auto;
+    padding: 6px 14px;
+  }
+
+  .site-footer .footer-brand .logo-plate img {
+    width: clamp(270px, 76vw, 330px);
+    max-width: 100%;
+    height: auto;
   }
 
   .site-footer .footer-brand p {

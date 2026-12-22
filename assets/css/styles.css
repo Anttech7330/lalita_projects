@@ -225,7 +225,7 @@ h4 {
 .header-topbar {
   background: linear-gradient(90deg, #3F77BB 0%, #194381 100%);
   color: #ffffff;
-  padding: 10px 0 11px;
+  padding: 8px 0;
 }
 
 .header-topbar-inner {
@@ -295,13 +295,13 @@ h4 {
   justify-content: space-between;
   gap: 1.5rem;
   pointer-events: auto;
-  padding: 14px 0.75rem;
+  padding: 9px 0.75rem;
   background: transparent;
   transition: padding var(--transition);
 }
 
 .site-header.is-scrolled .header-inner {
-  padding: 12px 0.75rem;
+  padding: 8px 0.75rem;
 }
 
 .brand-logo {
@@ -327,7 +327,7 @@ h4 {
 
 .site-header .logo-plate img {
   display: block;
-  width: clamp(220px, 19vw, 270px);
+  width: 300px;
   height: auto;
   margin: 0;
   padding: 0;
@@ -335,7 +335,7 @@ h4 {
 }
 
 .site-header.is-scrolled .logo-plate img {
-  width: clamp(200px, 17vw, 245px);
+  width: 300px;
   height: auto;
 }
 
@@ -767,7 +767,7 @@ h4 {
    Key Credentials Grid (3 Rows x 2 Columns after KPIs)
    ========================================================================== */
 .credentials-section {
-  padding: 1.5rem 0;
+  padding: 1.2rem 0;
   background: var(--gradient-brand, linear-gradient(135deg, #1E4D8C 0%, #2563A6 55%, #2B72B8 100%));
 }
 
@@ -792,7 +792,7 @@ h4 {
   display: flex;
   align-items: center;
   gap: 1rem;
-  padding: 0.95rem 0;
+  padding: 0.4rem 0;
   border-bottom: 1px solid rgba(255, 255, 255, 0.14);
 }
 
@@ -1255,7 +1255,7 @@ h4 {
 
 .machine-body p {
   font-size: 0.91rem;
-  color: var(--text-muted);
+  color: #000000;
   margin: 0 0 1rem;
 }
 
@@ -1280,56 +1280,144 @@ h4 {
    ========================================================================== */
 .why-section {
   background: var(--surface-white);
+  padding: 67px 0 76px;
 }
 
-.why-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1.5rem;
+.why-section .section-header {
+  margin-bottom: 52px;
+}
+
+.why-section .section-desc {
+  max-width: 520px;
+  margin: 14px auto 0;
+}
+
+.why-carousel {
+  position: relative;
+}
+
+.why-carousel-viewport {
+  overflow: hidden;
+  padding: 12px 6px 24px;
+  margin: -12px -6px 0;
+}
+
+.why-track {
+  display: flex;
+  gap: 16px;
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
 }
 
 .why-card {
-  background: #fff;
-  border: 1px solid var(--border-subtle);
-  border-radius: 18px;
-  padding: 1.75rem 1.5rem;
-  box-shadow: var(--shadow-sm);
-  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
-}
-
-.why-card:nth-child(2),
-.why-card:nth-child(3) {
-  background: #f5fafc;
+  flex: 0 0 calc((100% - (var(--why-cols, 4) - 1) * 16px) / var(--why-cols, 4));
+  min-width: 0;
+  min-height: 235px;
+  background: #FFFFFF;
+  border: 1px solid #D5DCE8;
+  border-radius: 10px;
+  padding: 18px 18px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
 .why-card:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-md);
-  border-color: rgba(16, 185, 129, 0.45);
+  transform: none;
+  border-color: #194481;
+  box-shadow: 0 12px 24px -6px rgba(0, 0, 0, 0.14);
 }
 
 .why-icon {
   width: 44px;
   height: 44px;
-  display: grid;
-  place-items: center;
-  margin-bottom: 1.1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
   border-radius: 50%;
-  color: var(--brand-emerald);
-  background: #e1f7f4;
+  font-size: 18px;
+  color: var(--brand-cobalt, #1E4D8C);
+  background: var(--surface-ice, #F2F7FC);
+  flex-shrink: 0;
+  transition: background 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+.why-icon svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+  display: block;
+}
+
+.why-card:hover .why-icon {
+  background: var(--gradient-brand, linear-gradient(135deg, #1E4D8C 0%, #2563A6 55%, #2B72B8 100%));
+  color: #FFFFFF;
+  transform: scale(1.05);
 }
 
 .why-card h3 {
-  font-size: 1.06rem;
-  color: var(--brand-navy);
-  margin-bottom: 0.6rem;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #000000;
+  margin: 0 0 12px;
 }
 
 .why-card p {
   margin: 0;
-  font-size: 0.92rem;
-  color: var(--text-muted);
-  line-height: 1.65;
+  font-size: 16px;
+  font-weight: 400;
+  color: #000000;
+  line-height: 1.5;
+}
+
+.why-card-link {
+  margin-top: auto;
+  padding-top: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 16px;
+  color: #194481;
+  transition: color 0.3s ease;
+}
+
+.why-card-link:hover {
+  color: #143F7B;
+}
+
+.why-dots {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 28px;
+}
+
+.why-dots[hidden] {
+  display: none;
+}
+
+.why-dot {
+  width: 12px;
+  height: 12px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #C8EDED;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.why-dot:hover,
+.why-dot.is-active {
+  background: #194481;
 }
 
 /* ==========================================================================
@@ -2288,13 +2376,13 @@ h4 {
   justify-content: space-between;
   gap: 1rem;
   padding-top: 1.5rem;
-  font-size: 18px;
+  font-size: 17px;
   color: rgba(190, 212, 238, 0.72);
 }
 
 .footer-bottom p,
 .footer-bottom a {
-  font-size: 18px;
+  font-size: 17px;
 }
 
 .footer-bottom a {
@@ -2360,26 +2448,35 @@ h4 {
 
 .enquiry-grid {
   display: grid;
-  grid-template-columns: 1.12fr 0.88fr;
-  gap: 2.25rem;
-  align-items: start;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: clamp(2rem, 4vw, 3.5rem);
+  align-items: center;
 }
 
 .enquiry-eyebrow {
+  display: inline-block;
+  margin-bottom: 0.65rem;
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
   color: var(--brand-emerald);
 }
 
 .enquiry-copy h2 {
-  margin: 0 0 0.75rem;
+  margin: 0 0 0.85rem;
   color: var(--brand-navy);
-  font-size: clamp(1.7rem, 3vw, 2.35rem);
-  line-height: 1.14;
+  font-size: clamp(1.65rem, 2.5vw, 2.125rem);
+  line-height: 1.18;
 }
 
 .enquiry-copy>p {
-  color: var(--text-muted);
+  color: var(--text-main);
   margin: 0;
-  font-size: 0.95rem;
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 520px;
 }
 
 .contact-methods {
@@ -2429,7 +2526,6 @@ a.contact-method:hover {
 }
 
 .enquiry-form {
-  order: -1;
   padding: 1.5rem;
   border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: 20px;
@@ -3135,7 +3231,7 @@ a.contact-method:hover {
   flex: 0 0 42px;
   width: 42px;
   height: 42px;
-  border-radius: 12px;
+  border-radius: 50%;
   background: var(--bg-mint);
   color: var(--secondary);
   border: 1px solid var(--border-color);
@@ -4188,22 +4284,22 @@ a.contact-method:hover {
 /* 1. Find Your Plant by Capacity */
 .capacity-finder-section {
   background: linear-gradient(90deg, #E9F0F9 0%, #FFFFFF 100%);
-  padding: 52px 0 72px;
+  padding: 48px 0 56px;
 }
 
 .capacity-finder-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 565px);
+  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
   align-items: center;
-  gap: 40px;
+  gap: 36px;
 }
 
 .capacity-finder-title {
   font-size: clamp(1.75rem, 2.8vw, 2.375rem);
   font-weight: 700;
-  line-height: 1.22;
+  line-height: 1.2;
   color: #000000;
-  margin-bottom: 16px;
+  margin-bottom: 12px;
 }
 
 .capacity-finder-desc {
@@ -4212,37 +4308,40 @@ a.contact-method:hover {
   font-weight: 500;
   line-height: 1.48;
   color: #4B4B4B;
-  max-width: 520px;
+  max-width: 500px;
 }
 
 .capacity-finder-card {
   background: linear-gradient(90deg, #194481 0%, #3F77BB 100%);
   border-radius: 10px;
-  padding: 22px 22px 28px;
+  padding: 15px 18px 16px;
   color: #FFFFFF;
   box-shadow: 0 18px 38px rgba(25, 68, 129, 0.16);
 }
 
 .capacity-tabs-heading {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 8px;
-  margin-bottom: 18px;
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 11px;
 }
 
 .capacity-tab-btn {
+  flex: 1 1 auto;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 7px 10px;
-  border-radius: 10px;
+  padding: 6px 8px;
+  border-radius: 8px;
   border: 2px solid transparent;
   background: transparent;
   color: #FFFFFF;
   font-family: var(--font-body);
-  font-size: 0.9rem;
+  font-size: 0.85rem;
   font-weight: 500;
-  line-height: 1.35;
+  line-height: 1.25;
+  white-space: nowrap;
   cursor: pointer;
   transition: border-color 0.2s ease, background-color 0.2s ease;
 }
@@ -4261,7 +4360,7 @@ a.contact-method:hover {
 .capacity-tab-panel {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 11px;
 }
 
 .capacity-tab-panel[hidden] {
@@ -4270,8 +4369,8 @@ a.contact-method:hover {
 
 .capacity-tab-panel p {
   margin: 0;
-  font-size: 1rem;
-  line-height: 1.55;
+  font-size: 0.96rem;
+  line-height: 1.45;
   color: #FFFFFF;
 }
 
@@ -4285,14 +4384,14 @@ a.contact-method:hover {
   align-items: center;
   justify-content: center;
   align-self: center;
-  min-width: 248px;
-  padding: 12px 22px;
+  min-width: 220px;
+  padding: 9px 20px;
   border-radius: 10px;
   background: #0ABC94;
   color: #FFFFFF;
-  font-size: 0.98rem;
+  font-size: 0.92rem;
   font-weight: 600;
-  line-height: 1.4;
+  line-height: 1.3;
   white-space: nowrap;
   transition: background-color 0.2s ease, transform 0.2s ease;
 }
@@ -4362,7 +4461,7 @@ a.contact-method:hover {
 .hww-card-icon {
   width: 48px;
   height: 48px;
-  border-radius: 12px;
+  border-radius: 50%;
   background: var(--surface-ice, #F2F7FC);
   color: var(--primary, #1E4D8C);
   display: inline-flex;
@@ -4398,8 +4497,8 @@ a.contact-method:hover {
 
 .hww-card p {
   margin: 0;
-  color: #475569;
-  font-size: 0.82rem;
+  color: #000000;
+  font-size: 15px;
   font-weight: 400;
   line-height: 1.55;
   overflow-wrap: break-word;
@@ -5239,7 +5338,7 @@ footer {
   flex: 0 0 56px;
   width: 56px;
   height: 56px;
-  border-radius: 10px;
+  border-radius: 50%;
   background: #EAF4FC;
   color: #194481;
   border: 1px solid rgba(25, 68, 129, 0.12);
@@ -5610,7 +5709,7 @@ footer {
 .about-feature-icon {
   width: 46px;
   height: 46px;
-  border-radius: 10px;
+  border-radius: 50%;
   background: #10BFA5;
   color: #FFFFFF;
   display: inline-flex;

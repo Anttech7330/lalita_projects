@@ -883,4 +883,121 @@ document.addEventListener('DOMContentLoaded', () => {
     updateCertCarousel();
     startCertAuto();
   }
+
+  /* ------------------------------------------------------------------------
+     12. Why Choose Us Carousel (4 / 2 / 1 Cards + Pagination Dots)
+     ------------------------------------------------------------------------ */
+  const whyCarousel = document.getElementById('whyCarousel');
+  const whyTrack = document.getElementById('whyTrack');
+  const whyDots = document.getElementById('whyDots');
+
+  if (whyCarousel && whyTrack && whyDots) {
+    const whyCards = Array.from(whyTrack.children);
+    let whyIndex = 0;
+    let whyTimer = null;
+    let whyCols = 0;
+    let touchStartX = 0;
+    let touchDeltaX = 0;
+
+    const getWhyCols = () => {
+      if (window.innerWidth <= 767) return 1;
+      if (window.innerWidth <= 1024) return 2;
+      return 4;
+    };
+
+    const syncWhyDots = (steps) => {
+      const buttons = Array.from(whyDots.children);
+      buttons.forEach((btn, idx) => {
+        const active = idx === whyIndex;
+        btn.classList.toggle('is-active', active);
+        btn.setAttribute('aria-selected', String(active));
+      });
+      whyDots.hidden = steps <= 1;
+    };
+
+    const buildWhyDots = (steps) => {
+      whyDots.innerHTML = '';
+      for (let i = 0; i < steps; i += 1) {
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'why-dot';
+        dot.setAttribute('aria-label', `Show Why Choose Us slide ${i + 1}`);
+        dot.addEventListener('click', () => goWhy(i));
+        whyDots.appendChild(dot);
+      }
+      syncWhyDots(steps);
+    };
+
+    const updateWhyCarousel = () => {
+      const cols = getWhyCols();
+      const steps = Math.max(1, whyCards.length - cols + 1);
+      if (whyIndex >= steps) whyIndex = 0;
+
+      whyCarousel.style.setProperty('--why-cols', String(cols));
+      if (cols !== whyCols) {
+        whyCols = cols;
+        buildWhyDots(steps);
+      } else {
+        syncWhyDots(steps);
+      }
+
+      const cardWidth = whyCards[0]?.getBoundingClientRect().width || 0;
+      const trackStyles = window.getComputedStyle(whyTrack);
+      const gap = parseFloat(trackStyles.columnGap || trackStyles.gap || '16') || 16;
+      const offset = whyIndex * (cardWidth + gap);
+      whyTrack.style.transform = `translate3d(-${offset}px, 0, 0)`;
+    };
+
+    const goWhy = (nextIdx) => {
+      const cols = getWhyCols();
+      const steps = Math.max(1, whyCards.length - cols + 1);
+      whyIndex = ((nextIdx % steps) + steps) % steps;
+      updateWhyCarousel();
+    };
+
+    const stopWhyAuto = () => {
+      if (whyTimer) {
+        clearInterval(whyTimer);
+        whyTimer = null;
+      }
+    };
+
+    const startWhyAuto = () => {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      stopWhyAuto();
+      whyTimer = setInterval(() => goWhy(whyIndex + 1), 3500);
+    };
+
+    whyCarousel.addEventListener('mouseenter', stopWhyAuto);
+    whyCarousel.addEventListener('mouseleave', startWhyAuto);
+    whyCarousel.addEventListener('focusin', stopWhyAuto);
+    whyCarousel.addEventListener('focusout', startWhyAuto);
+
+    whyCarousel.addEventListener('touchstart', (e) => {
+      stopWhyAuto();
+      touchStartX = e.touches[0].clientX;
+      touchDeltaX = 0;
+    }, { passive: true });
+
+    whyCarousel.addEventListener('touchmove', (e) => {
+      touchDeltaX = e.touches[0].clientX - touchStartX;
+    }, { passive: true });
+
+    whyCarousel.addEventListener('touchend', () => {
+      if (Math.abs(touchDeltaX) > 40) {
+        goWhy(touchDeltaX < 0 ? whyIndex + 1 : whyIndex - 1);
+      }
+      touchDeltaX = 0;
+      startWhyAuto();
+    }, { passive: true });
+
+    let whyResizeTimer;
+    window.addEventListener('resize', () => {
+      clearTimeout(whyResizeTimer);
+      whyResizeTimer = setTimeout(updateWhyCarousel, 120);
+    });
+
+    updateWhyCarousel();
+    startWhyAuto();
+  }
 });
