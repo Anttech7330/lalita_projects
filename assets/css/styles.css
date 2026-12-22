@@ -4321,7 +4321,7 @@ a.contact-method:hover {
 
 .capacity-tabs-heading {
   display: flex;
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
   justify-content: space-between;
   gap: 6px;
   margin-bottom: 11px;
@@ -4332,13 +4332,13 @@ a.contact-method:hover {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 6px 8px;
+  padding: 6px 10px;
   border-radius: 8px;
   border: 2px solid transparent;
   background: transparent;
   color: #FFFFFF;
   font-family: var(--font-body);
-  font-size: 0.85rem;
+  font-size: 20px;
   font-weight: 500;
   line-height: 1.25;
   white-space: nowrap;
