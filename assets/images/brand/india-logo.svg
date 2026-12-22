@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="India Tricolour Emblem">
+  <defs>
+    <clipPath id="india-circle">
+      <circle cx="32" cy="32" r="30"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#india-circle)">
+    <rect x="0" y="0" width="64" height="21.34" fill="#FF9933"/>
+    <rect x="0" y="21.34" width="64" height="21.32" fill="#FFFFFF"/>
+    <rect x="0" y="42.66" width="64" height="21.34" fill="#138808"/>
+    <g transform="translate(32 32)" stroke="#000080" fill="none">
+      <circle r="8.2" stroke-width="1.35"/>
+      <circle r="1.6" fill="#000080" stroke="none"/>
+      <g stroke-width="0.75" stroke-linecap="round">
+        <line x1="0" y1="-8.2" x2="0" y2="8.2"/>
+        <line x1="-8.2" y1="0" x2="8.2" y2="0"/>
+        <line x1="-5.8" y1="-5.8" x2="5.8" y2="5.8"/>
+        <line x1="-5.8" y1="5.8" x2="5.8" y2="-5.8"/>
+        <line x1="-2.12" y1="-7.92" x2="2.12" y2="7.92"/>
+        <line x1="-7.92" y1="-2.12" x2="7.92" y2="2.12"/>
+        <line x1="-7.92" y1="2.12" x2="7.92" y2="-2.12"/>
+        <line x1="-2.12" y1="7.92" x2="2.12" y2="-7.92"/>
+        <line x1="-4.1" y1="-7.1" x2="4.1" y2="7.1"/>
+        <line x1="-7.1" y1="-4.1" x2="7.1" y2="4.1"/>
+        <line x1="-7.1" y1="4.1" x2="7.1" y2="-4.1"/>
+        <line x1="-4.1" y1="7.1" x2="4.1" y2="-7.1"/>
+      </g>
+    </g>
+  </g>
+  <circle cx="32" cy="32" r="30" fill="none" stroke="rgba(11,31,59,0.14)" stroke-width="1"/>
+</svg>

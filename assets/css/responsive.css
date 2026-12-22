@@ -1,0 +1,1258 @@
+/* ==========================================================================
+   Lalita Projects Pvt. Ltd. — Responsive Stylesheet
+   All @media breakpoints and viewport-specific rules extracted from styles.css
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+  .certification-marquee-item {
+    font-size: 16px;
+    padding: 0 20px;
+    gap: 8px;
+  }
+
+  .certification-marquee-item img {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+@media (max-width: 767px) {
+  .certification-marquee {
+    padding: 9px 0;
+  }
+
+  .certification-marquee-item {
+    font-size: 14px;
+    padding: 0 14px;
+    gap: 7px;
+  }
+
+  .certification-marquee-item img {
+    width: 27px;
+    height: 27px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .certification-marquee-track {
+    scroll-behavior: auto;
+  }
+}
+
+@media (orientation: landscape) {
+  .video-player-wrap {
+    width: min(100%, calc(100vh * 16 / 9));
+    width: min(100%, calc(100dvh * 16 / 9));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .trust-track,
+  .clients-track {
+    animation: none;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+@media (min-width: 1081px) {
+  .section-header {
+    max-width: 860px;
+  }
+
+  .section-title,
+  .vision-content h2,
+  .enquiry-copy h2,
+  .mwp-commitment h2 {
+    font-size: 38px;
+    line-height: 1.15;
+  }
+
+  .section-desc,
+  .section-header p,
+  .about-copy .body-text,
+  .vision-content blockquote,
+  .enquiry-copy>p,
+  .faq-answer p,
+  .drives-text,
+  .mwp-commitment p {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 1080px) {
+  .hero {
+    height: auto;
+    min-height: 0;
+    display: block;
+    background: var(--surface-dark);
+    padding: 0;
+  }
+
+  .hero-media {
+    position: relative;
+    inset: auto;
+    z-index: 1;
+    width: 100%;
+    height: 50vh;
+    height: 50svh;
+    min-height: 360px;
+    overflow: hidden;
+    background: var(--surface-dark);
+  }
+
+  .hero-bg-img,
+  .hero-bg-video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: none;
+  }
+
+  .hero-overlay {
+    background: linear-gradient(180deg,
+        rgba(9, 27, 54, 0.08) 0%,
+        rgba(9, 27, 54, 0.16) 52%,
+        rgba(9, 27, 54, 0.72) 82%,
+        #091B36 100%);
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-top: -2px;
+    padding: 1.35rem 1rem 2.25rem;
+    background: linear-gradient(180deg, #091B36 0%, #0F294D 100%);
+  }
+
+  .hero-title-strong,
+  .hero-title-sub {
+    font-size: clamp(28px, 5vw, 42px);
+    line-height: 1.15;
+  }
+
+  .hero-subtitle {
+    margin-top: 22px;
+  }
+
+  .hero-cta-group {
+    margin-top: 26px;
+  }
+
+  .enquiry-grid {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+  }
+
+  .enquiry-form {
+    order: 0;
+  }
+
+  .section-desc,
+  .section-header p,
+  .why-card p,
+  .machine-card p,
+  .specialised-card p,
+  .blog-body p,
+  .faq-answer p,
+  .enquiry-copy>p {
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--text-main);
+    text-align: justify;
+  }
+
+  .enquiry-form>p,
+  .enquiry-form-note {
+    font-size: 16px;
+    line-height: 1.65;
+    color: rgba(235, 244, 255, 0.9);
+  }
+
+  .testimonials-desc,
+  .vision-content blockquote {
+    font-size: 16px;
+    line-height: 1.65;
+    text-align: justify;
+  }
+
+  .hero-stats {
+    gap: 1.5rem;
+    padding: 0.55rem 1.35rem;
+    margin: 0 auto 0.9rem;
+  }
+
+  .header-topbar {
+    display: none;
+  }
+
+  .header-inner {
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 8px 0.75rem;
+  }
+
+  .site-header .logo-plate img,
+  .site-header.is-scrolled .logo-plate img {
+    width: clamp(235px, 64vw, 310px);
+    height: auto;
+  }
+
+  .main-nav,
+  .btn-quote-ref {
+    display: none;
+  }
+
+  .mobile-toggle {
+    display: inline-flex;
+  }
+
+  .about-grid,
+  .contact-grid,
+  .contact-page-grid,
+  .drives-layout,
+  .vision-card {
+    grid-template-columns: 1fr;
+  }
+
+  .visual-frame {
+    min-height: 0;
+  }
+
+  .visual-frame img {
+    position: static;
+    width: 100%;
+    height: auto;
+  }
+
+  .machine-card,
+  .video-card,
+  .specialised-card,
+  .mwp-stage-card {
+    flex: 0 0 calc((100% - 1.5rem) / 2);
+  }
+
+  .carousel-arrow--prev {
+    left: 0.35rem;
+  }
+
+  .carousel-arrow--next {
+    right: 0.35rem;
+  }
+
+  .process-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+    justify-items: center;
+  }
+
+  .process-card {
+    width: 100%;
+    max-width: 210px;
+  }
+
+  .process-arrow {
+    display: none;
+  }
+
+  .why-grid,
+  .footer-grid,
+  .blog-grid,
+  .drives-grid,
+  .mwp-benefits-grid,
+  .mwp-licenses-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mwp-gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mwp-gallery-grid--3col {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .mwp-gallery-grid--5col .gallery-tile:last-child,
+  .mwp-gallery-grid .gallery-tile--span2 {
+    grid-column: span 2;
+    aspect-ratio: 16 / 7;
+  }
+
+  .mwp-two-col {
+    grid-template-columns: 1fr;
+  }
+
+  .specialised-card {
+    flex: 0 0 calc((100% - 1.5rem) / 2);
+  }
+
+  .gallery-masonry {
+    column-count: 3;
+  }
+}
+
+@media (max-width: 680px) {
+  .hero {
+    padding: 0;
+  }
+
+  .hero-media {
+    height: 48vh;
+    height: 48svh;
+    min-height: 330px;
+  }
+
+  .hero-bg-img,
+  .hero-bg-video {
+    object-position: center center;
+  }
+
+  .hero-content {
+    padding: 1.35rem 0.75rem 1.85rem;
+  }
+
+  .hero-main {
+    max-width: 100%;
+  }
+
+  .hero-eyebrow {
+    font-size: 14px;
+    line-height: 18px;
+    letter-spacing: 1.4px;
+    color: #19D3A2;
+  }
+
+  .hero-title {
+    margin-top: 12px;
+    gap: 8px;
+  }
+
+  .hero-title-strong {
+    font-size: clamp(20px, 6.1vw, 26px);
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+
+  .hero-title-strong .lp-hl {
+    color: #8EC5FF;
+  }
+
+  .hero-title-sub {
+    font-size: clamp(20px, 6vw, 24px);
+    line-height: 1.25;
+  }
+
+  .hero-subtitle {
+    width: 100%;
+    max-width: 100%;
+    margin: 14px 0 0;
+    font-size: 18px;
+    line-height: 27px;
+    letter-spacing: 0.15px;
+  }
+
+  .hero-subtitle br {
+    display: none;
+  }
+
+  .hero-subtitle-hl {
+    color: #19D3A2;
+    font-weight: 600;
+  }
+
+  .hero-cta-group {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    margin-top: 20px;
+    width: 100%;
+  }
+
+  .hero-cta-group .btn {
+    width: 100%;
+    justify-content: center;
+    padding: 13px 18px;
+    font-size: 16px;
+  }
+
+  .credentials-section {
+    padding: 0.75rem 0;
+  }
+
+  .credentials-card {
+    padding: 0;
+    border-radius: 0;
+  }
+
+  .credentials-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 0.85rem;
+  }
+
+  .credentials-item {
+    gap: 0.55rem;
+    padding: 0.75rem 0;
+  }
+
+  .credentials-icon {
+    width: 32px;
+    height: 32px;
+  }
+
+  .credentials-icon::before {
+    width: 16px;
+    height: 16px;
+  }
+
+  .credentials-text {
+    font-size: 17px;
+    line-height: 1.3;
+  }
+
+  .section-title,
+  .vision-content h2,
+  .enquiry-copy h2 {
+    font-size: clamp(24px, 6.4vw, 32px);
+    line-height: 1.2;
+  }
+
+  .section-desc,
+  .section-header p,
+  .about-copy .body-text,
+  .why-card p,
+  .machine-card p,
+  .specialised-card p,
+  .blog-body p,
+  .faq-answer p,
+  .enquiry-copy>p {
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.65;
+    color: #061529;
+    text-align: justify;
+  }
+
+  .enquiry-form>p,
+  .enquiry-form-note {
+    font-size: 16px;
+    line-height: 1.65;
+    color: rgba(235, 244, 255, 0.9);
+  }
+
+  .testimonials-desc,
+  .vision-content blockquote {
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.65;
+    text-align: justify;
+  }
+
+  .hero-kpis {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .kpi-item {
+    border-right: none;
+  }
+
+  .machine-card,
+  .video-card,
+  .specialised-card,
+  .mwp-stage-card {
+    flex: 0 0 100%;
+  }
+
+  .process-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .gallery-masonry {
+    column-count: 2;
+  }
+
+  .contact-map-wrap,
+  .contact-map {
+    min-height: 360px;
+  }
+
+  .page-banner {
+    min-height: 340px;
+    padding: 4rem 0;
+  }
+
+  .contact-info-card,
+  .contact-page-form-wrap {
+    padding: 1.5rem;
+  }
+
+  .edge-map-frame {
+    height: 360px;
+  }
+
+  .why-grid,
+  .footer-grid,
+  .blog-grid,
+  .drives-checklist,
+  .mwp-benefits-grid,
+  .mwp-licenses-grid,
+  .form-row-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .mwp-gallery-grid,
+  .mwp-gallery-grid--3col,
+  .mwp-gallery-grid--5col {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mwp-gallery-grid--5col .gallery-tile:last-child,
+  .mwp-gallery-grid .gallery-tile--span2 {
+    grid-column: span 2;
+    aspect-ratio: 16 / 7;
+  }
+
+  .mwp-capacity-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .site-modal-dialog--blog {
+    padding: 1.5rem 1.25rem;
+  }
+
+  #videoModal.site-modal {
+    padding: 0;
+  }
+
+  .site-modal-dialog--video {
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    max-width: 100%;
+    padding: 0;
+    border-radius: 0;
+    border: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .site-modal-dialog--video .site-modal-close {
+    top: max(1rem, env(safe-area-inset-top));
+    right: 1rem;
+  }
+
+  .client-logo {
+    flex: 0 0 auto;
+    min-width: 180px;
+    height: 128px;
+    padding: 0.3rem 0.45rem;
+  }
+
+  .header-actions .btn-primary {
+    display: none;
+  }
+
+  .container {
+    padding-inline: 0.65rem;
+  }
+
+  .header-inner,
+  .site-header.is-scrolled .header-inner {
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.42rem 0.65rem 0.42rem 0.85rem;
+  }
+
+  .brand-logo {
+    flex: 1 1 auto;
+    min-width: 0;
+    max-width: calc(100% - 52px);
+    justify-content: flex-start;
+  }
+
+  .site-header .logo-plate {
+    max-width: 100%;
+    justify-content: flex-start;
+  }
+
+  .site-header .logo-plate img,
+  .site-header.is-scrolled .logo-plate img {
+    height: auto;
+    max-height: 44px;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+    object-position: left center;
+  }
+
+  .social-dock {
+    display: flex;
+    right: 0;
+    bottom: calc(0.85rem + env(safe-area-inset-bottom));
+    gap: 0.45rem;
+    padding: 0.38rem;
+    border-radius: 999px;
+    border-right: 0;
+  }
+
+  .social-dock-link {
+    width: 38px;
+    height: 38px;
+  }
+
+  .social-dock-link svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  .mobile-cta {
+    display: none;
+  }
+
+  .enquiry-form {
+    padding: 1.25rem 1.1rem;
+  }
+
+  .enquiry-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .enquiry-field.full {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 992px) {
+  .capacity-finder-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .capacity-finder-copy {
+    text-align: center;
+  }
+
+  .capacity-finder-desc {
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .capacity-finder-section {
+    padding: 36px 0;
+  }
+
+  .capacity-finder-card {
+    padding: 20px 16px;
+  }
+
+  .capacity-tab-panel p {
+    text-align: center;
+    font-size: 0.94rem;
+  }
+
+  .capacity-cta-btn {
+    width: 100%;
+    min-width: 0;
+    align-self: stretch;
+  }
+}
+
+@media (min-width: 1200px) {
+  .hww-section .container {
+    max-width: 1340px;
+  }
+}
+
+@media (max-width: 1120px) {
+  .hww-section {
+    padding: 52px 0;
+  }
+
+  .hww-cards-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+  }
+}
+
+@media (max-width: 767px) {
+  .hww-cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .hww-card p {
+    color: #090D16;
+    font-size: 0.92rem;
+    font-weight: 500;
+    line-height: 1.6;
+  }
+}
+
+@media (max-width: 520px) {
+  .hww-section {
+    padding: 44px 0;
+  }
+
+  .hww-header {
+    margin-bottom: 28px;
+  }
+
+  .hww-cards-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .hww-card {
+    padding: 22px 18px;
+  }
+
+  .hww-card h3 {
+    min-height: 0;
+  }
+
+  .hww-card p {
+    color: #090D16;
+    font-size: 0.95rem;
+    font-weight: 500;
+    line-height: 1.6;
+  }
+}
+
+@media (max-width: 600px) {
+  .cert-support-section {
+    padding: 48px 0 54px;
+  }
+
+  .cert-carousel-wrap {
+    padding: 0 42px;
+  }
+
+  .cert-carousel-arrow {
+    width: 34px;
+    height: 34px;
+  }
+
+  .cert-card {
+    padding: 0 0 20px;
+  }
+
+  .cert-card-logo {
+    height: 156px;
+    padding: 10px 14px;
+  }
+}
+
+@media (max-width: 992px) {
+  .reviews-split-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .reviews-summary-desc {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .client-reviews-section {
+    padding: 48px 0 56px;
+  }
+
+  .review-feature-card {
+    padding: 26px 22px 24px;
+  }
+
+  .review-feature-text {
+    font-size: 1rem;
+  }
+}
+
+@media (min-width: 1025px) {
+  .faq-cta-card {
+    background: none;
+    overflow: visible;
+  }
+
+  .faq-cta-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 494px;
+    height: 100%;
+    background: url("../images/ui/faq-engineer-card.png") left top / 494px auto no-repeat;
+    border-radius: 10px;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .faq-cta-card>* {
+    position: relative;
+    z-index: 1;
+  }
+}
+
+@media (max-width: 992px) {
+  .faq-split-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .faq-cta-card {
+    max-width: 440px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .faq-header-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 767px) {
+  .faq-section {
+    padding: 44px 0 56px;
+  }
+
+  .faq-main-col {
+    text-align: center;
+  }
+
+  .faq-header-row {
+    align-items: center;
+  }
+
+  .faq-subnote {
+    border-left: 0;
+    padding: 0;
+    text-align: center;
+  }
+
+  .faq-section .faq-list {
+    text-align: left;
+  }
+}
+
+@media (max-width: 480px) {
+  .capacity-tabs-heading {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cert-carousel-wrap {
+    padding: 0 36px;
+  }
+
+  .cert-card-logo {
+    height: 156px;
+    padding: 10px 14px;
+  }
+
+  .reviews-rating-row {
+    gap: 12px;
+  }
+
+  .reviews-score {
+    font-size: 2.3rem;
+  }
+
+  .review-feature-card {
+    padding: 22px 18px 20px;
+  }
+
+  .reviews-stage-deck::after {
+    left: 10px;
+    right: 10px;
+  }
+
+  .faq-cta-card {
+    min-height: 320px;
+    padding: 24px 20px;
+  }
+
+  .faq-cta-copy h2 {
+    font-size: 1.32rem;
+    max-width: 100%;
+  }
+
+  .faq-cta-copy p {
+    max-width: 100%;
+  }
+
+  .faq-section .faq-question {
+    padding: 12px 14px;
+    font-size: 0.94rem;
+  }
+
+  .faq-section .faq-answer-inner p {
+    padding: 0 14px 14px;
+    font-size: 0.88rem;
+  }
+}
+
+@media (max-width: 1024px) {
+
+  .container,
+  .hww-section .container {
+    width: 100%;
+    max-width: 100%;
+    padding-inline: 16px;
+  }
+
+  .cert-carousel-viewport,
+  .reviews-carousel-viewport {
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .faq-cta-card {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .enquiry-grid,
+  .capacity-finder-grid,
+  .reviews-split-grid,
+  .faq-split-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .enquiry-form,
+  .capacity-finder-card,
+  .reviews-stage-deck,
+  .reviews-stage-viewport,
+  .review-feature-card,
+  .vision-card {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .container,
+  .hww-section .container {
+    padding-inline: 14px;
+  }
+}
+
+@media (min-width: 768px) {
+
+  p,
+  .section-desc,
+  .capacity-finder-desc,
+  .cert-support-desc,
+  .hww-card p,
+  .why-card p,
+  .faq-section .faq-answer-inner p,
+  .faq-subnote,
+  .review-feature-text,
+  .review-feature-author p {
+    font-size: 18px !important;
+    color: #0B1F3B;
+    line-height: 1.6;
+  }
+
+  .cert-card p {
+    font-size: 17px !important;
+    color: #0B1F3B;
+    line-height: 1.55;
+  }
+
+  .blog-card p,
+  .blog-card .blog-body p {
+    font-size: 16px !important;
+    color: #0B1F3B;
+    line-height: 1.6;
+  }
+
+  .hero p,
+  .credentials-section p,
+  .hww-header p,
+  .capacity-finder-card p,
+  .client-reviews-section .reviews-summary-col p,
+  .testimonials-section .testimonials-desc,
+  .testimonials-section .video-card p,
+  .faq-cta-card p,
+  .site-footer p {
+    font-size: 18px !important;
+    color: #FFFFFF;
+    line-height: 1.6;
+  }
+
+  .site-footer .footer-bottom,
+  .site-footer .footer-bottom p,
+  .site-footer .footer-bottom a {
+    font-size: 18px !important;
+  }
+}
+
+@media (max-width: 767px) {
+
+  p,
+  .section-desc,
+  .capacity-finder-desc,
+  .cert-support-desc,
+  .hww-card p,
+  .cert-card p,
+  .why-card p,
+  .faq-subnote,
+  .review-feature-text,
+  .review-feature-author p {
+    font-size: 20px;
+    color: #000000;
+    font-weight: 500;
+    line-height: 1.55;
+  }
+
+  .blog-card .blog-body h3 {
+    font-size: 20px;
+    line-height: 1.35;
+  }
+
+  .blog-card p,
+  .blog-card .blog-body p {
+    font-size: 17px;
+    color: #000000;
+    font-weight: 500;
+    line-height: 1.55;
+  }
+
+  .faq-section .faq-item .faq-question,
+  .faq-section .faq-item .faq-question span,
+  .faq-section .faq-item .faq-answer p,
+  .faq-section .faq-item .faq-answer-inner p {
+    font-size: 18px;
+    line-height: 1.55;
+  }
+
+  .hero p,
+  .credentials-section p,
+  .hww-header p,
+  .capacity-finder-card p,
+  .client-reviews-section .reviews-summary-col p,
+  .testimonials-section .testimonials-desc,
+  .faq-cta-card p,
+  .site-footer p {
+    font-size: 20px;
+    color: #FFFFFF;
+    font-weight: 500;
+    line-height: 1.55;
+  }
+
+  .testimonials-section .video-card .video-card-body h3,
+  .testimonials-section .video-card p,
+  .testimonials-section .video-card .video-author strong,
+  .testimonials-section .video-card .video-author span,
+  .testimonials-section .video-card .video-badge,
+  .testimonials-section .video-card .video-duration {
+    font-size: 17px;
+    line-height: 1.5;
+  }
+
+  .contact-method,
+  .contact-method strong,
+  .contact-method span {
+    font-size: 16px;
+    line-height: 1.45;
+  }
+
+  .site-header .logo-plate img,
+  .site-header.is-scrolled .logo-plate img {
+    width: clamp(225px, 70vw, 300px);
+    height: auto;
+  }
+
+  .machinery-section .machine-card {
+    flex: 0 0 100%;
+  }
+
+  .machinery-section .machine-specs li {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .why-card h3 {
+    font-size: 20px;
+    line-height: 1.3;
+  }
+
+  .why-card p {
+    font-size: 18px;
+    line-height: 1.6;
+  }
+
+  /* Mobile Footer: centered text, 18px titles, 17px list items */
+  .site-footer {
+    text-align: center;
+  }
+
+  .site-footer .footer-grid {
+    justify-items: center;
+    text-align: center;
+  }
+
+  .site-footer .footer-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .site-footer .footer-brand .logo-plate {
+    margin-inline: auto;
+  }
+
+  .site-footer .footer-brand p {
+    margin-inline: auto;
+    text-align: center;
+    font-size: 17px;
+  }
+
+  .site-footer h4 {
+    font-size: 18px;
+    line-height: 1.35;
+    text-align: center;
+  }
+
+  .site-footer .footer-links {
+    justify-items: center;
+    text-align: center;
+  }
+
+  .site-footer .footer-links li,
+  .site-footer .footer-links a {
+    font-size: 17px;
+    line-height: 1.55;
+    text-align: center;
+  }
+
+  .site-footer .footer-social-links {
+    justify-content: center;
+  }
+
+  .site-footer .footer-bottom {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 17px;
+  }
+
+  .site-footer .footer-bottom p,
+  .site-footer .footer-bottom a {
+    text-align: center;
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 1080px) {
+
+  .about-hero-grid,
+  .about-story-grid,
+  .about-specialised-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-cards-3col,
+  .about-feature-grid,
+  .about-steps-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about-split-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .about-cta-banner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 767px) {
+  .about-page .about-main p {
+    font-size: 0.98rem !important;
+    line-height: 1.65;
+  }
+
+  .about-metrics-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .about-story-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+
+  .about-check-list {
+    grid-template-columns: 1fr;
+  }
+
+  .about-cards-3col,
+  .about-feature-grid,
+  .about-steps-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-hero-actions,
+  .about-cta-banner-actions {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .about-hero-actions .about-btn,
+  .about-cta-banner-actions .about-btn,
+  .about-story-actions .about-btn {
+    width: 100%;
+  }
+
+  .about-page .site-footer {
+    padding-bottom: 5.5rem;
+  }
+}
+
+@media (max-width: 440px) {
+  .about-story-stats {
+    grid-template-columns: 1fr;
+    gap: 0.85rem;
+  }
+
+  .about-product-body,
+  .about-work-body,
+  .about-feature-card,
+  .about-step-card {
+    padding: 1.25rem;
+  }
+}
