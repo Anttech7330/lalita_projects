@@ -1,80 +1,6 @@
 'use strict';
 
 document.addEventListener('DOMContentLoaded', () => {
-  /* ------------------------------------------------------------------------
-     0. Certification Marquee (Seamless Infinite Scroll)
-     ------------------------------------------------------------------------ */
-  const initCertificationMarquee = () => {
-    document.querySelectorAll('.certification-marquee').forEach((marquee) => {
-      if (marquee.dataset.marqueeReady === 'true') return;
-      const track = marquee.querySelector('.certification-marquee-track');
-      const originalGroup = track?.querySelector('.certification-marquee-group');
-      if (!track || !originalGroup) return;
-
-      marquee.dataset.marqueeReady = 'true';
-      const images = Array.from(originalGroup.querySelectorAll('img'));
-
-      Promise.all(
-        images.map((img) => {
-          if (img.complete) return Promise.resolve();
-          return new Promise((resolve) => {
-            img.addEventListener('load', resolve, { once: true });
-            img.addEventListener('error', resolve, { once: true });
-          });
-        })
-      ).then(() => {
-        if (!marquee.isConnected) return;
-        track.querySelectorAll('[data-marquee-clone]').forEach((el) => el.remove());
-
-        const groupWidth = originalGroup.getBoundingClientRect().width;
-        const containerWidth = marquee.getBoundingClientRect().width;
-        if (!groupWidth || !containerWidth) {
-          marquee.dataset.marqueeReady = 'false';
-          return;
-        }
-
-        while (track.scrollWidth < containerWidth + groupWidth) {
-          const clone = originalGroup.cloneNode(true);
-          clone.setAttribute('data-marquee-clone', 'true');
-          clone.setAttribute('aria-hidden', 'true');
-          track.appendChild(clone);
-        }
-
-        const duration = groupWidth / 70;
-        track.style.animation = 'none';
-        track.style.transform = 'translateX(0)';
-        void track.offsetHeight;
-
-        let styleEl = document.getElementById('certificationMarqueeKeyframes');
-        if (!styleEl) {
-          styleEl = document.createElement('style');
-          styleEl.id = 'certificationMarqueeKeyframes';
-          document.head.appendChild(styleEl);
-        }
-        styleEl.textContent = `@keyframes certificationInfiniteScroll { from { transform: translateX(0); } to { transform: translateX(-${groupWidth}px); } }`;
-        track.style.animation = `certificationInfiniteScroll ${duration}s linear infinite`;
-      });
-    });
-  };
-
-  initCertificationMarquee();
-  window.addEventListener('load', initCertificationMarquee);
-  let marqueeResizeTimer;
-  window.addEventListener('resize', () => {
-    clearTimeout(marqueeResizeTimer);
-    marqueeResizeTimer = setTimeout(() => {
-      document.querySelectorAll('.certification-marquee').forEach((marquee) => {
-        marquee.dataset.marqueeReady = 'false';
-        const track = marquee.querySelector('.certification-marquee-track');
-        if (track) {
-          track.querySelectorAll('[data-marquee-clone]').forEach((el) => el.remove());
-          track.style.animation = 'none';
-        }
-      });
-      initCertificationMarquee();
-    }, 150);
-  });
-
   const header = document.getElementById('siteHeader');
   const mobileToggle = document.getElementById('mobileToggle');
   const mobileDrawer = document.getElementById('mobileDrawer');
@@ -188,6 +114,11 @@ document.addEventListener('DOMContentLoaded', () => {
   initHorizontalCarousel('boppFeaturesTrack', 'boppPrev', 'boppNext', '.mwp-stage-card');
   initHorizontalCarousel('stickerFeaturesTrack', 'stickerPrev', 'stickerNext', '.mwp-stage-card');
   initHorizontalCarousel('manualShrinkTrack', 'manualShrinkPrev', 'manualShrinkNext', '.mwp-stage-card');
+  initHorizontalCarousel('aboutWorksTrack', 'aboutWorksPrev', 'aboutWorksNext', '.about-work-card');
+  initHorizontalCarousel('aboutProductsTrack', 'aboutProductsPrev', 'aboutProductsNext', '.about-product-card');
+  initHorizontalCarousel('aboutLicensesTrack', 'aboutLicensesPrev', 'aboutLicensesNext', '.about-feature-card');
+  initHorizontalCarousel('aboutStepsTrack', 'aboutStepsPrev', 'aboutStepsNext', '.about-step-card');
+  initHorizontalCarousel('aboutBenefitsTrack', 'aboutBenefitsPrev', 'aboutBenefitsNext', '.about-feature-card');
   const testimonialsTrack = initHorizontalCarousel('testimonialsTrack', 'testimonialsPrev', 'testimonialsNext', '.video-card');
 
   const initSmoothAutoScroll = (track, containerSelector, speedPxPerSec = 28, shouldRun = null) => {
