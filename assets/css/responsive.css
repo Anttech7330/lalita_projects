@@ -776,8 +776,53 @@
     gap: 32px;
   }
 
+  .reviews-summary-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .reviews-heading {
+    text-align: center;
+  }
+
+  .reviews-rating-block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+
+  .reviews-rating-row {
+    justify-content: center;
+    flex-wrap: nowrap;
+    gap: 12px;
+  }
+
+  .reviews-score {
+    font-size: 3.1rem;
+  }
+
+  .reviews-stars-inline {
+    font-size: 1.55rem;
+    letter-spacing: 3px;
+  }
+
+  .reviews-rating-caption {
+    text-align: center !important;
+    white-space: nowrap;
+    font-size: clamp(14.5px, 4.1vw, 18px) !important;
+  }
+
   .reviews-summary-desc {
     max-width: 100%;
+  }
+
+  .reviews-nav-controls {
+    display: flex;
+    justify-content: center;
+    width: 100%;
   }
 }
 
@@ -827,14 +872,42 @@
   }
 
   .faq-cta-card {
-    max-width: 440px;
     width: 100%;
+    max-width: 480px;
+    min-height: clamp(305px, 78vw, 375px);
     margin: 0 auto;
+    padding: 26px 20px 22px;
+    align-items: flex-start;
+    justify-content: space-between;
+    text-align: left;
+    background: url("../images/ui/faq-engineer-card.png") left top / 110% 100% no-repeat;
   }
 
-  .faq-cta-copy h2,
+  .faq-cta-copy {
+    display: block;
+    text-align: left;
+    width: 100%;
+  }
+
+  .faq-cta-copy h2 {
+    max-width: 54%;
+    margin-bottom: 10px;
+    font-size: clamp(17px, 4.5vw, 22px);
+    line-height: 1.2;
+    text-align: left;
+  }
+
   .faq-cta-copy p {
-    max-width: 100%;
+    max-width: 48%;
+    font-size: clamp(13px, 3.4vw, 15px) !important;
+    line-height: 1.38 !important;
+    text-align: left !important;
+  }
+
+  .faq-cta-btn {
+    align-self: flex-start;
+    font-size: clamp(13px, 3.4vw, 15px);
+    padding: 10px 16px;
   }
 
   .faq-header-row {
@@ -847,6 +920,11 @@
 @media (max-width: 767px) {
   .faq-section {
     padding: 44px 0 56px;
+  }
+
+  .faq-cta-card {
+    width: 100%;
+    max-width: 100%;
   }
 
   .faq-main-col {
@@ -882,12 +960,12 @@
     padding: 10px 14px;
   }
 
-  .reviews-rating-row {
-    gap: 12px;
+  .reviews-score {
+    font-size: 3rem;
   }
 
-  .reviews-score {
-    font-size: 2.3rem;
+  .reviews-stars-inline {
+    font-size: 1.5rem;
   }
 
   .review-feature-card {
@@ -897,20 +975,6 @@
   .reviews-stage-deck::after {
     left: 10px;
     right: 10px;
-  }
-
-  .faq-cta-card {
-    min-height: 320px;
-    padding: 24px 20px;
-  }
-
-  .faq-cta-copy h2 {
-    font-size: 1.32rem;
-    max-width: 100%;
-  }
-
-  .faq-cta-copy p {
-    max-width: 100%;
   }
 
   .faq-section .faq-question {
@@ -939,11 +1003,6 @@
     margin-right: 0;
     padding-left: 0;
     padding-right: 0;
-  }
-
-  .faq-cta-card {
-    max-width: 100%;
-    width: 100%;
   }
 
   .enquiry-grid,
@@ -1237,12 +1296,43 @@
 
   .vision-content,
   .vision-content h2,
-  .vision-content blockquote,
   .vision-content .founder-meta,
   .vision-content .founder-meta strong,
   .vision-content .founder-meta span {
     text-align: center;
     align-items: center;
+  }
+
+  .vision-content h2 {
+    font-size: clamp(26px, 6.8vw, 34px);
+    line-height: 1.22;
+  }
+
+  .vision-content blockquote {
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.62;
+    padding-left: 1rem;
+    text-align: justify !important;
+    text-align-last: left;
+    text-justify: inter-word;
+    hyphens: auto;
+    -webkit-hyphens: auto;
+    -ms-hyphens: auto;
+    hyphenate-limit-chars: 6 3 2;
+    overflow-wrap: break-word;
+    word-spacing: -0.03em;
+    letter-spacing: -0.015em;
+  }
+
+  .vision-content .founder-meta strong {
+    font-size: 20px;
+    line-height: 1.35;
+  }
+
+  .vision-content .founder-meta span {
+    font-size: 17px;
+    line-height: 1.45;
   }
 
   .why-section {
@@ -1383,7 +1473,7 @@
     font-size: 17px;
   }
 
-  .home-page :where(main, footer) p:not(.hero-eyebrow) {
+  .home-page :where(main, footer) p:not(.hero-eyebrow):not(.reviews-rating-caption):not(.faq-cta-copy p) {
     text-align: justify !important;
     text-align-last: left;
     text-justify: inter-word;
@@ -1412,6 +1502,20 @@
 
   .home-page .cert-card p {
     padding-inline: 12px;
+  }
+
+  .home-page .faq-cta-copy p {
+    font-size: clamp(13px, 3.4vw, 15px) !important;
+    line-height: 1.38 !important;
+    text-align: left !important;
+    text-align-last: left !important;
+  }
+
+  .home-page .reviews-rating-caption {
+    text-align: center !important;
+    text-align-last: center !important;
+    white-space: nowrap;
+    font-size: clamp(14.5px, 4.1vw, 18px) !important;
   }
 
   .home-page .site-footer .footer-brand p {

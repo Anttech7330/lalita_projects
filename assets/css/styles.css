@@ -4663,11 +4663,15 @@ a.contact-method:hover {
   color: #7CC4FA;
 }
 
+.reviews-rating-block {
+  margin-bottom: 18px;
+}
+
 .reviews-rating-row {
   display: flex;
   align-items: center;
-  gap: 16px;
-  margin-bottom: 18px;
+  gap: 14px;
+  margin-bottom: 8px;
 }
 
 .reviews-score {
@@ -4680,17 +4684,18 @@ a.contact-method:hover {
 
 .reviews-stars-inline {
   color: #FBBF24;
-  font-size: 1rem;
+  font-size: 1.25rem;
   letter-spacing: 2px;
-  line-height: 1.2;
-  margin-bottom: 4px;
+  line-height: 1;
+  margin-bottom: 0;
+  white-space: nowrap;
 }
 
-.reviews-score-meta p {
+.reviews-rating-caption {
   margin: 0;
-  font-size: 0.86rem;
+  font-size: 0.95rem;
   font-weight: 500;
-  color: rgba(234, 243, 255, 0.88);
+  color: rgba(234, 243, 255, 0.9);
 }
 
 .reviews-summary-desc {
