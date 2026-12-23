@@ -102,6 +102,10 @@ document.addEventListener('DOMContentLoaded', () => {
   const machineryTrack = initHorizontalCarousel('machineryTrack', 'machineryPrev', 'machineryNext', '.machine-card');
   initHorizontalCarousel('specialisedTrack', 'specialisedPrev', 'specialisedNext', '.specialised-card');
   const mwpStagesTrack = initHorizontalCarousel('mwpStagesTrack', 'mwpStagesPrev', 'mwpStagesNext', '.mwp-stage-card');
+  const mwpStagesIconTrack = initHorizontalCarousel('mwpStagesIconTrack', 'mwpStagesIconPrev', 'mwpStagesIconNext', '.about-feature-card');
+  const roStagesIconTrack = initHorizontalCarousel('roStagesIconTrack', 'roStagesIconPrev', 'roStagesIconNext', '.about-feature-card');
+  const boppFeaturesIconTrack = initHorizontalCarousel('boppFeaturesIconTrack', 'boppFeaturesIconPrev', 'boppFeaturesIconNext', '.about-feature-card');
+  const fullWrapStepsIconTrack = initHorizontalCarousel('fullWrapStepsIconTrack', 'fullWrapStepsIconPrev', 'fullWrapStepsIconNext', '.about-feature-card');
   initHorizontalCarousel('mwpMachineryTrack', 'mwpMachineryPrev', 'mwpMachineryNext', '.mwp-stage-card');
   const roStagesTrack = initHorizontalCarousel('roStagesTrack', 'roStagesPrev', 'roStagesNext', '.mwp-stage-card');
   initHorizontalCarousel('roComponentsTrack', 'roComponentsPrev', 'roComponentsNext', '.mwp-stage-card');
@@ -173,6 +177,10 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   initSmoothAutoScroll(mwpStagesTrack, '.mwp-stages-carousel', 26);
+  initSmoothAutoScroll(mwpStagesIconTrack, '.about-carousel-wrap', 26);
+  initSmoothAutoScroll(roStagesIconTrack, '.about-carousel-wrap', 26);
+  initSmoothAutoScroll(boppFeaturesIconTrack, '.about-carousel-wrap', 26);
+  initSmoothAutoScroll(fullWrapStepsIconTrack, '.about-carousel-wrap', 26);
   initSmoothAutoScroll(roStagesTrack, '.mwp-stages-carousel', 26);
 
   document.querySelectorAll('[data-filter]').forEach((trigger) => {

@@ -316,6 +316,11 @@
     white-space: nowrap;
   }
 
+  body:not(.home-page) .hero-title-strong {
+    white-space: normal;
+    overflow-wrap: break-word;
+  }
+
   .hero-title-strong .lp-hl {
     color: #8EC5FF;
   }
@@ -1487,7 +1492,7 @@
     font-kerning: normal;
   }
 
-  .home-page .hero-subtitle br {
+  .hero-subtitle br {
     display: none;
   }
 
@@ -1547,16 +1552,6 @@
 }
 
 @media (max-width: 1080px) {
-  .about-page .hero-media {
-    height: 42vh;
-    height: 42svh;
-  }
-
-  .about-page .hero-content {
-    padding-top: 1.1rem;
-    padding-bottom: 1.25rem;
-  }
-
   .about-hero-grid,
   .about-heritage-grid,
   .about-story-grid,
@@ -1598,6 +1593,7 @@
 
   .about-carousel--3col .about-work-card,
   .about-carousel--3col .about-product-card,
+  .about-carousel--3col .about-feature-card,
   .about-carousel--4col .about-feature-card,
   .about-carousel--4col .about-step-card {
     flex: 0 0 calc((100% - 1.4rem) / 2);
@@ -1625,22 +1621,12 @@
   .about-metric-item {
     flex-direction: column;
     text-align: center;
-    padding: 1rem 0.9rem;
+    padding: 0 0.9rem;
     gap: 0.6rem;
   }
 }
 
 @media (max-width: 767px) {
-  .about-page .hero-media {
-    height: 36vh;
-    height: 36svh;
-    min-height: 240px;
-  }
-
-  .about-page .hero-content {
-    padding: 1rem 0.75rem 1.25rem;
-  }
-
   .about-page .about-section,
   .about-page .about-section-block,
   .about-page .about-specialised-band {
@@ -1648,7 +1634,7 @@
   }
 
   .about-page .about-metrics {
-    padding: 1.15rem 0;
+    padding: 0.75rem 0;
   }
 
   .about-page :where(.about-main > section:not(.hero):not(.certification-marquee)) p {
@@ -1668,7 +1654,7 @@
   }
 
   .about-metric-item {
-    padding: 1rem 1rem;
+    padding: 0 1rem;
     text-align: center;
   }
 
@@ -1727,6 +1713,7 @@
 
   .about-carousel--3col .about-work-card,
   .about-carousel--3col .about-product-card,
+  .about-carousel--3col .about-feature-card,
   .about-carousel--4col .about-feature-card,
   .about-carousel--4col .about-step-card {
     flex: 0 0 100%;
@@ -1766,5 +1753,91 @@
   .about-feature-card,
   .about-step-card {
     padding: 1.25rem;
+  }
+}
+
+/* Mineral Water Plant Page Responsive Rules */
+@media (max-width: 1080px) {
+  .mwp-split-grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .mwp-split-copy {
+    align-items: center;
+    text-align: center;
+  }
+
+  .mwp-split-copy .about-heading,
+  .about-page .mwp-split-lead {
+    text-align: center;
+  }
+
+  .mwp-steps-4col,
+  .mwp-benefits-4col {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .mwp-light-checklist {
+    grid-template-columns: 1fr;
+  }
+
+  .mwp-light-checklist li {
+    text-align: left;
+  }
+
+  .mwp-steps-4col,
+  .mwp-benefits-4col {
+    grid-template-columns: 1fr;
+  }
+
+  .mwp-band-cta,
+  .mwp-split-copy .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .contact-info-card h2,
+  .contact-page-form-wrap .quote-form h3 {
+    text-align: center;
+  }
+
+  .contact-page main p:not(.hero-eyebrow) {
+    font-size: 20px;
+    line-height: 1.55;
+  }
+
+  .contact-page-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .contact-page-grid > *,
+  .contact-info-card,
+  .contact-info-item,
+  .contact-info-item > div,
+  .contact-page-form-wrap,
+  .quote-form,
+  .quote-form .form-row,
+  .quote-form .form-row-2 {
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .contact-info-item p,
+  .contact-email-links a,
+  .contact-phone-links a {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  .contact-info-item p {
+    text-align: left;
+  }
+
+  .contact-info-lead {
+    text-align: center;
   }
 }
