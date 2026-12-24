@@ -1299,10 +1299,10 @@
   .machinery-section .machinery-carousel .carousel-arrow {
     width: 42px;
     height: 42px;
-    background: var(--brand-navy);
-    color: #FFFFFF;
-    border: 2px solid #FFFFFF;
-    box-shadow: 0 8px 20px rgba(7, 20, 38, 0.28);
+    background: #FFFFFF;
+    color: var(--brand-navy);
+    border: 1px solid rgba(25, 68, 129, 0.2);
+    box-shadow: 0 8px 20px rgba(7, 20, 38, 0.22);
   }
 
   .machinery-section .machine-body {
@@ -1523,8 +1523,14 @@
   .about-section-prose p,
   .mwp-light-checklist li,
   .drives-checklist li,
-  .credentials-item {
-    text-align: left;
+  .credentials-item,
+  .site-modal-dialog--blog,
+  .site-modal-dialog--blog h3,
+  .blog-modal-content,
+  .blog-modal-content h4,
+  .blog-modal-content p,
+  .blog-modal-content li {
+    text-align: left !important;
     text-wrap: pretty;
   }
 
@@ -1885,6 +1891,14 @@
   }
 
   .contact-info-lead {
+    text-align: center;
+  }
+
+  .related-machine-card,
+  .related-machine-card h3,
+  .related-machine-card p,
+  .related-machine-link {
+    align-items: center;
     text-align: center;
   }
 }
