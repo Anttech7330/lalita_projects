@@ -449,6 +449,67 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   const BLOG_ARTICLES = {
+    'ro-setup-kolkata': {
+      category: 'Industry Insights • November 6, 2026',
+      title: 'RO Water Treatment Plant Setup: A Complete Guide for Businesses in Kolkata',
+      html: `
+        <p>Kolkata&rsquo;s groundwater presents significant quality challenges for businesses that depend on clean water. TDS levels across the city regularly exceed the 500 ppm safe drinking limit, with some areas in Howrah and North Kolkata recording readings above 1,200 ppm, alongside varying levels of iron, hardness, salts, and arsenic.</p>
+        <h4>Why Kolkata Businesses Need RO Water Treatment</h4>
+        <p>For food processing units, hotels, hospitals, pharmaceutical facilities, and packaged drinking water manufacturers, an RO water treatment plant setup is a regulatory and operational necessity. Reverse osmosis removes 95% to 99% of dissolved salts, heavy metals, bacteria, and viruses.</p>
+        <h4>10-Stage RO Water Treatment Process</h4>
+        <ul>
+          <li><strong>Pre-Treatment:</strong> Raw water intake, multi-grade sand filtration (suspended solids &amp; turbidity), activated carbon filtration (chlorine, odour, organics), water softening &amp; iron removal, and 5/1-micron cartridge filtration.</li>
+          <li><strong>Membrane Separation:</strong> High-pressure pump forces water through semi-permeable RO membranes, separating purified permeate from reject concentrate.</li>
+          <li><strong>Post-Treatment &amp; Storage:</strong> UV steriliser, ozone disinfection for shelf life, optional mineral dosing, and stainless-steel treated water storage.</li>
+        </ul>
+        <h4>Regulatory Compliances in Kolkata</h4>
+        <ul>
+          <li><strong>FSSAI Licence:</strong> Mandatory for packaged drinking water, with monthly microbiological and quarterly chemical testing at NABL-accredited laboratories under FSSAI&rsquo;s January 2026 regime.</li>
+          <li><strong>BIS Certification (IS 14543):</strong> Required for ISI-marked packaged drinking water.</li>
+          <li><strong>CGWA / SWID NOC &amp; WBPCB Consent:</strong> Groundwater extraction clearance and Pollution Control Board Consent to Establish / Operate, plus Trade Licence and GST.</li>
+        </ul>
+        <p>Most RO plant installations in Kolkata are completed within 2 to 4 weeks, followed by 1 to 2 weeks of commissioning and operator training.</p>
+      `,
+    },
+    'choose-turnkey-partner': {
+      category: 'Industry Insights • November 6, 2026',
+      title: 'How to Choose the Right Partner for a Turnkey Packaged Drinking Water Plant in India: A Complete Buyer’s Guide',
+      html: `
+        <p>Setting up a packaged drinking water business involves coordinating machinery procurement, plant design, regulatory approvals, and installation under a single plan. A turnkey partner places accountability with one provider from start to finish.</p>
+        <h4>What a Turnkey Plant Includes</h4>
+        <p>A complete turnkey solution covers site survey, CAD layout planning, water treatment (RO, sand/carbon filters, UV, ozone), bottling machinery (RFC, PET blowing), packaging equipment (labelling, wrapping, batch coding), QC laboratory setup, commissioning, and operator training.</p>
+        <h4>Key Evaluation Criteria</h4>
+        <ul>
+          <li><strong>Experience &amp; Track Record:</strong> Verifiable installations, client references, and ISO 9001:2015 manufacturing standards.</li>
+          <li><strong>Complete Machinery Range:</strong> Single-vendor supply across treatment, blowing, filling, labelling, wrapping, and coding.</li>
+          <li><strong>Licensing &amp; Lab Support:</strong> Active guidance on FSSAI, BIS/ISI, CGWA/SWID, PCB consent, and NABL-aligned testing protocols.</li>
+          <li><strong>After-Sales &amp; AMC:</strong> Dedicated helpline, on-site service engineers, local spare parts availability, and documented AMC programmes.</li>
+        </ul>
+        <h4>Red Flags to Avoid</h4>
+        <ul>
+          <li>No verifiable installation history or site visit opportunities.</li>
+          <li>Incomplete machinery range or zero licensing support.</li>
+          <li>Vague after-sales terms or unrealistically low pricing that hides inferior components.</li>
+        </ul>
+      `,
+    },
+    'site-to-commissioning': {
+      category: 'Industry Insights • October 31, 2026',
+      title: 'From Site Selection to Commissioning: A Complete Guide to Planning Mineral Water Projects in India',
+      html: `
+        <p>Launching a successful mineral water plant in India demands a structured sequence covering site evaluation, raw water testing, regulatory clearances, machinery selection, and operational readiness.</p>
+        <h4>Phase 1: Site Selection &amp; Raw Water Testing</h4>
+        <p>Choose an accessible industrial or highway-connected site with reliable water supply and adequate space for treatment, bottling, and warehousing. Always test the raw water source at a NABL-accredited laboratory for TDS, hardness, iron, arsenic, fluoride, pH, and microbial load before sizing machinery.</p>
+        <h4>Phase 2: Licensing &amp; FSSAI&rsquo;s Testing Regime</h4>
+        <ul>
+          <li><strong>Monthly:</strong> Microbiological tests (coliforms, Pseudomonas aeruginosa, Salmonella &amp; Shigella, Vibrio cholerae).</li>
+          <li><strong>Quarterly:</strong> Chemical parameters (iron, manganese, nitrate, nitrite, barium, copper, aluminium).</li>
+          <li><strong>Every Six Months:</strong> Pesticide residues, container migration tests, and full-parameter analysis, plus CPCB EPR registration for plastic packaging.</li>
+        </ul>
+        <h4>Phase 3 &amp; 4: Machinery, Installation &amp; Commissioning</h4>
+        <p>Integrate pre-treatment, RO membranes, UV, ozonation, mineral dosing, SS storage, rotary RFC filling, labelling, and shrink wrapping. Prepare civil flooring, drainage, 3-phase power, and QC lab space before commissioning trial runs and operator training (typically 45&ndash;90 days).</p>
+      `,
+    },
     'bis-guide': {
       category: 'Licensing & Compliance',
       title: 'Complete Guide to FSSAI Licence & BIS (IS 14543:2024) for Water Plants',

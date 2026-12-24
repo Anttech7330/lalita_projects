@@ -1286,8 +1286,23 @@
     height: auto;
   }
 
+  .machinery-section .machinery-grid {
+    padding: 0.5rem 0 1rem;
+    scroll-snap-type: x mandatory;
+  }
+
   .machinery-section .machine-card {
     flex: 0 0 100%;
+    scroll-snap-align: start;
+  }
+
+  .machinery-section .machinery-carousel .carousel-arrow {
+    width: 42px;
+    height: 42px;
+    background: var(--brand-navy);
+    color: #FFFFFF;
+    border: 2px solid #FFFFFF;
+    box-shadow: 0 8px 20px rgba(7, 20, 38, 0.28);
   }
 
   .machinery-section .machine-body {
