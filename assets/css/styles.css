@@ -2620,8 +2620,8 @@ a.contact-method:hover {
 }
 
 .social-dock-link {
-  width: 40px;
-  height: 40px;
+  width: 52px;
+  height: 52px;
   border-radius: 50%;
   display: inline-flex;
   align-items: center;
@@ -2632,8 +2632,8 @@ a.contact-method:hover {
 }
 
 .social-dock-link svg {
-  width: 21px;
-  height: 21px;
+  width: 26px;
+  height: 26px;
 }
 
 .social-dock-link:hover {
