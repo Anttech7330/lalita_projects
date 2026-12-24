@@ -280,9 +280,9 @@
   }
 
   .hero-media {
-    height: 48vh;
-    height: 48svh;
-    min-height: 330px;
+    height: calc(100vh - 72px);
+    height: calc(100svh - 72px);
+    min-height: 460px;
   }
 
   .hero-bg-img,
@@ -1478,17 +1478,18 @@
     font-size: 17px;
   }
 
-  .home-page :where(main, footer) p:not(.hero-eyebrow):not(.reviews-rating-caption):not(.faq-cta-copy p) {
+  :where(main, footer) p:not(.hero-eyebrow):not(.reviews-rating-caption):not(.faq-cta-copy p):not(.about-metric-item p),
+  :where(main) li:not(.breadcrumb li) {
     text-align: justify !important;
     text-align-last: left;
     text-justify: inter-word;
     hyphens: auto;
     -webkit-hyphens: auto;
     -ms-hyphens: auto;
-    hyphenate-limit-chars: 6 3 2;
+    hyphenate-limit-chars: 5 2 2;
     overflow-wrap: break-word;
-    word-spacing: -0.03em;
-    letter-spacing: -0.015em;
+    word-spacing: -0.04em;
+    letter-spacing: -0.01em;
     font-kerning: normal;
   }
 
@@ -1501,7 +1502,13 @@
   .home-page .machine-body,
   .home-page .blog-body,
   .home-page .review-feature-card,
-  .home-page .faq-cta-card {
+  .home-page .faq-cta-card,
+  .about-feature-card,
+  .about-product-body,
+  .about-work-body,
+  .about-step-card,
+  .contact-info-card,
+  .contact-page-form-wrap {
     padding-inline: 14px;
   }
 
@@ -1834,10 +1841,12 @@
   }
 
   .contact-info-item p {
-    text-align: left;
+    text-align: justify !important;
+    text-align-last: left;
   }
 
   .contact-info-lead {
-    text-align: center;
+    text-align: justify !important;
+    text-align-last: left;
   }
 }
