@@ -280,9 +280,13 @@
   }
 
   .hero-media {
-    height: calc(100vh - 72px);
-    height: calc(100svh - 72px);
-    min-height: 460px;
+    height: 48vh;
+    height: 48svh;
+    min-height: 330px;
+  }
+
+  .hero-overlay {
+    background: none;
   }
 
   .hero-bg-img,
@@ -291,6 +295,7 @@
   }
 
   .hero-content {
+    margin-top: 0;
     padding: 1.35rem 0.75rem 1.85rem;
   }
 

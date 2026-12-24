@@ -176,12 +176,39 @@ document.addEventListener('DOMContentLoaded', () => {
     requestAnimationFrame(stepAutoScroll);
   };
 
-  initSmoothAutoScroll(mwpStagesTrack, '.mwp-stages-carousel', 26);
-  initSmoothAutoScroll(mwpStagesIconTrack, '.about-carousel-wrap', 26);
-  initSmoothAutoScroll(roStagesIconTrack, '.about-carousel-wrap', 26);
-  initSmoothAutoScroll(boppFeaturesIconTrack, '.about-carousel-wrap', 26);
-  initSmoothAutoScroll(fullWrapStepsIconTrack, '.about-carousel-wrap', 26);
-  initSmoothAutoScroll(roStagesTrack, '.mwp-stages-carousel', 26);
+  /* Smooth auto-scroll disabled on Services carousels; manual left/right arrows remain active. */
+
+  // Keep hero background video playing smoothly when visible
+  const heroVideo = document.querySelector('.hero-bg-video');
+  if (heroVideo) {
+    const ensureVideoPlay = () => {
+      if (heroVideo.paused && !document.hidden) {
+        heroVideo.play().catch(() => {});
+      }
+    };
+    if ('IntersectionObserver' in window) {
+      const heroObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              ensureVideoPlay();
+            } else if (!heroVideo.paused) {
+              heroVideo.pause();
+            }
+          });
+        },
+        { threshold: 0.05 }
+      );
+      heroObserver.observe(heroVideo);
+    }
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) {
+        heroVideo.pause();
+      } else {
+        ensureVideoPlay();
+      }
+    });
+  }
 
   document.querySelectorAll('[data-filter]').forEach((trigger) => {
     trigger.addEventListener('click', () => {
