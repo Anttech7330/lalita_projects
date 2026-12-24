@@ -1901,34 +1901,4 @@
     align-items: center;
     text-align: center;
   }
-
-  .section-desc,
-  .section-header p,
-  .about-subtext,
-  .testimonials-desc,
-  .cert-support-desc,
-  .mwp-split-lead,
-  .about-specialised-text,
-  .enquiry-copy>p,
-  .capacity-finder-desc,
-  .faq-subnote,
-  .machine-card p,
-  .why-card p,
-  .hww-card p,
-  .cert-card p,
-  .blog-body p,
-  .about-feature-card p,
-  .about-product-body p,
-  .about-work-body p,
-  .about-step-card p,
-  .related-machine-card p {
-    text-align: justify !important;
-    text-align-last: left;
-    text-justify: inter-word;
-    hyphens: auto;
-    -webkit-hyphens: auto;
-    -ms-hyphens: auto;
-    hyphenate-limit-chars: 6 3 2;
-    overflow-wrap: break-word;
-  }
 }
