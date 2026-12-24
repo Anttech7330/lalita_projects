@@ -6173,3 +6173,35 @@ footer {
   object-fit: contain;
   padding: 1.5rem;
 }
+
+/* Clean Centered & Balanced Section / Card Paragraph Typography */
+.section-desc,
+.section-header p,
+.about-subtext,
+.why-card p,
+.hww-card p,
+.cert-card p,
+.about-page .about-feature-card p,
+.about-page .about-product-body p,
+.about-page .about-work-body p {
+  font-weight: 400;
+  line-height: 1.58;
+  color: #000000;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.about-page .about-step-card p {
+  font-weight: 400;
+  line-height: 1.58;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.testimonials-desc,
+.cert-support-desc {
+  font-weight: 400;
+  line-height: 1.58;
+  text-align: center;
+  text-wrap: balance;
+}

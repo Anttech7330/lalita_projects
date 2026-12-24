@@ -121,11 +121,9 @@
   }
 
   .enquiry-copy h2 {
-    text-align: justify;
-    text-align-last: left;
-    text-justify: inter-word;
-    hyphens: auto;
-    -webkit-hyphens: auto;
+    text-align: center;
+    hyphens: none;
+    -webkit-hyphens: none;
   }
 
   .enquiry-form {
@@ -141,7 +139,7 @@
     font-size: 16px;
     line-height: 1.65;
     color: var(--text-main);
-    text-align: justify;
+    text-align: center;
   }
 
   .enquiry-form>p,
@@ -151,11 +149,16 @@
     color: rgba(235, 244, 255, 0.9);
   }
 
-  .testimonials-desc,
+  .testimonials-desc {
+    font-size: 16px;
+    line-height: 1.65;
+    text-align: center;
+  }
+
   .vision-content blockquote {
     font-size: 16px;
     line-height: 1.65;
-    text-align: justify;
+    text-align: left;
   }
 
   .hero-stats {
@@ -1165,12 +1168,18 @@
   .machine-card p,
   .specialised-card p,
   .blog-body p,
-  .faq-answer p {
+  .faq-answer p,
+  .about-subtext,
+  .about-feature-card p,
+  .about-product-body p,
+  .about-work-body p,
+  .about-step-card p {
     font-size: 20px;
     color: #000000;
-    font-weight: 500;
+    font-weight: 400;
     line-height: 1.55;
     text-align: center;
+    text-wrap: balance;
   }
 
   .blog-card .blog-body {
@@ -1193,8 +1202,10 @@
   .blog-card .blog-body p {
     font-size: 17px;
     color: #000000;
-    font-weight: 500;
+    font-weight: 400;
     line-height: 1.55;
+    text-align: center;
+    text-wrap: balance;
   }
 
   .cert-card h3 {
@@ -1217,10 +1228,12 @@
   .client-reviews-section .reviews-summary-col p,
   .testimonials-section .testimonials-desc,
   .faq-cta-card p,
-  .site-footer p {
+  .site-footer p,
+  .about-step-card p,
+  .about-specialised-text {
     font-size: 20px;
     color: #FFFFFF;
-    font-weight: 500;
+    font-weight: 400;
     line-height: 1.55;
   }
 
@@ -1323,16 +1336,13 @@
     font-weight: 500;
     line-height: 1.62;
     padding-left: 1rem;
-    text-align: justify !important;
-    text-align-last: left;
-    text-justify: inter-word;
-    hyphens: auto;
-    -webkit-hyphens: auto;
-    -ms-hyphens: auto;
-    hyphenate-limit-chars: 6 3 2;
+    text-align: left;
+    hyphens: none;
+    -webkit-hyphens: none;
+    -ms-hyphens: none;
     overflow-wrap: break-word;
-    word-spacing: -0.03em;
-    letter-spacing: -0.015em;
+    word-spacing: normal;
+    letter-spacing: normal;
   }
 
   .vision-content .founder-meta strong {
@@ -1483,19 +1493,29 @@
     font-size: 17px;
   }
 
-  :where(main, footer) p:not(.hero-eyebrow):not(.reviews-rating-caption):not(.faq-cta-copy p):not(.about-metric-item p),
-  :where(main) li:not(.breadcrumb li) {
-    text-align: justify !important;
-    text-align-last: left;
-    text-justify: inter-word;
-    hyphens: auto;
-    -webkit-hyphens: auto;
-    -ms-hyphens: auto;
-    hyphenate-limit-chars: 5 2 2;
+  :where(main, footer) p,
+  :where(main) li {
+    hyphens: none;
+    -webkit-hyphens: none;
+    -ms-hyphens: none;
     overflow-wrap: break-word;
-    word-spacing: -0.04em;
-    letter-spacing: -0.01em;
+    word-spacing: normal;
+    letter-spacing: normal;
     font-kerning: normal;
+  }
+
+  .faq-answer p,
+  .about-section-prose p,
+  .mwp-light-checklist li,
+  .drives-checklist li,
+  .credentials-item {
+    text-align: left;
+    text-wrap: pretty;
+  }
+
+  .enquiry-copy>p {
+    text-align: center;
+    text-wrap: balance;
   }
 
   .hero-subtitle br {
@@ -1846,12 +1866,10 @@
   }
 
   .contact-info-item p {
-    text-align: justify !important;
-    text-align-last: left;
+    text-align: left;
   }
 
   .contact-info-lead {
-    text-align: justify !important;
-    text-align-last: left;
+    text-align: center;
   }
 }
