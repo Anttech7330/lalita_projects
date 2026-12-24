@@ -1894,6 +1894,11 @@
     text-align: center;
   }
 
+  .contact-info-actions {
+    display: flex;
+    justify-content: center;
+  }
+
   .related-machine-card,
   .related-machine-card h3,
   .related-machine-card p,
